@@ -1,0 +1,41 @@
+# Student Management System
+
+A beginner Python project that manages student records using Object-Oriented Programming (OOP) and file handling.
+
+## Features
+
+* Add Student
+* View Students
+* Search Student by ID
+* Update Student Details
+* Delete Student
+* Save Data to File
+* Load Data from File
+
+## Technologies Used
+
+* Python
+* OOP (Classes and Objects)
+* File Handling
+* Lists and Functions
+
+## How to Run
+
+1. Clone the repository.
+2. Navigate to the Student Management System folder.
+3. Run the Python file:
+
+```bash
+python student_class.py
+```
+
+## Learning Outcomes
+
+This project helped me practice:
+
+* Classes and Objects
+* Functions
+* Loops and Conditions
+* File Handling
+* Basic CRUD Operations
+* Debugging and Problem Solving
